@@ -24,21 +24,31 @@ Instant server side encrypted messaging app with HTML/CSS JavaScript and PHP: Ma
 
 - [You?](https://github.com/blocus-org/blocus-chatroom/contribute.md)
 
-## How to use
-- Go visit the official instance [chatroom.blocus.ch](https://chatroom.blocus.ch)
-- Download the [android app](https://github.com/blocus-org/blocus-chatroom-android/tags) (Alpha)
+## How to host (Linux)
 
-## How to host
+### Debian
 
-You need to setup an apache/php/mariadb webserver
-- [Linux](#linux)
-- [Windows](#windows) (soon)
-- [Web server already setup](#config)
+#### Install a firewall
+```bash
+apt update
+apt install ufw
+```
 
+#### Setup firewall
+```bash
+ufw allow "WWW Full"
 
-## <a name='linux'>Linux</a>
+```
 
-[Here](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mariadb-php-lamp-stack-on-debian-11) 's a complete tutorial for setting up your own php/mysql/apache webserver .<br> Made by digital ocean for Debian 11.
+#### install apache web server
+```bash
+apt install apache2
+```
+
+#### Clone repository:<br>
+```bash
+git clone https://github.com/zqfdrshj/blocus-chatroom.git
+```
 
 
 ## <a name='config'> Web server is setup</a>
