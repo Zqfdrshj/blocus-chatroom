@@ -1,3 +1,11 @@
 <div class="footer">
-    <p><?= $app_name?> <?= $app_version?></p> <?= $donate?> <p>GNU AGPL-v3.0<br><a href=<?= $source_code?>>Source</a></p>
+    <p>
+        <?= $app_name?>
+        <?= $app_version?>
+    </p>
+
+    <p>
+        Licence: MIT<br>
+        <a href=<?= $footer_link?>>Source</a>
+    </p>
 </div>
